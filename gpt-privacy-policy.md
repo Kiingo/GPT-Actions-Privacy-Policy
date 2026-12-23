@@ -86,7 +86,7 @@ If you are located in the EEA, you have the following rights:
 - **Objection**: Object to data processing, especially for marketing.
 - **Automated Decision-Making**: Opt-out of profiling and automated decisions.
 
-To exercise these rights, please contact us at [insert contact method].
+To exercise these rights, please contact us at websitecontact@kiingo.com.
 
 #### **Rights Under CCPA and CPRA**
 
@@ -96,7 +96,7 @@ California residents have additional rights:
 - **Right to Opt-Out**: We do not sell data, but if this changes, you will be notified and given the opportunity to opt-out.
 - **Right to Non-Discrimination**: We will not discriminate against you for exercising your rights.
 
-To exercise your CCPA/CPRA rights, please contact us at [insert contact method].
+To exercise your CCPA/CPRA rights, please contact us at websitecontact@kiingo.com.
 
 ---
 
@@ -137,10 +137,10 @@ Our Service does not address anyone under the age of 13. We do not knowingly col
 You may access, update, or delete your Personal Data directly within your account settings. To exercise these rights or if you need assistance, contact us.
 
 #### **Opt-Out and Do Not Sell My Personal Information (CCPA)**
-California residents can opt out of data sales by visiting [insert opt-out link] or contacting us.
+California residents can opt out of data sales by visiting [https://kiingo.com/contact](https://kiingo.com/contact) or contacting us.
 
 #### **Data Portability and Objection (GDPR)**
-To request a copy of your data or object to processing, contact us at [insert contact method].
+To request a copy of your data or object to processing, contact us at websitecontact@kiingo.com.
 
 ---
 
@@ -166,5 +166,5 @@ We may update our Privacy Policy periodically. Changes will be effective upon po
 
 For questions or to exercise your privacy rights, contact us:
 
-- **Website**: [https://kiingo.com/contact-us](https://kiingo.com/contact-us)
+- **Website**: [https://kiingo.com/contact](https://kiingo.com/contact)
 - **Address**: Kiingo LLC, 17595 Harvard Ave Ste C, Irvine, CA 92614, United States
