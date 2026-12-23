@@ -137,7 +137,7 @@ Our Service does not address anyone under the age of 13. We do not knowingly col
 You may access, update, or delete your Personal Data directly within your account settings. To exercise these rights or if you need assistance, contact us.
 
 #### **Opt-Out and Do Not Sell My Personal Information (CCPA)**
-California residents can opt out of data sales by visiting [https://kiingo.com/contact](https://kiingo.com/contact) or contacting us.
+California residents can opt out of data sales by visiting [https://kiingo.com/your-privacy-choices](https://kiingo.com/your-privacy-choices) or contacting us.
 
 #### **Data Portability and Objection (GDPR)**
 To request a copy of your data or object to processing, contact us at websitecontact@kiingo.com.
